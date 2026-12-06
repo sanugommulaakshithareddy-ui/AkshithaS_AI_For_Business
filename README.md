@@ -2,7 +2,7 @@ Applied AI Solutions for Business and Technology<br>
 Akshitha Reddy S <br>
 
 Reflection section<br>
-What you learned across all modules<br>
+What you learned across all modules?<br>
 Throughout this course, I have gained a comprehensive understanding of the entire Machine Learning lifecycle—from raw data ingestion and exploratory data analysis (EDA) to feature engineering, model selection, hyperparameter tuning, and final deployment. I learned how classical algorithms (like Decision Trees, SVMs, and Dimensionality Reduction) compare and contrast with deep learning structures (Artificial Neural Networks and Sequential NLP models), giving me a versatile toolkit to solve diverse analytical problems.
 
 Skills you developed (e.g., data preprocessing, model tuning, visualization)<br>
@@ -11,7 +11,7 @@ Skills you developed (e.g., data preprocessing, model tuning, visualization)<br>
 * **Model Tuning & Optimization:** Gained hands-on experience optimizing hyperparameters, utilizing cross-validation, and preventing overfitting using regularization and dropout.
 * **Visualization & Diagnostics:** Created insightful diagnostic plots, including ROC curves, confusion matrices, loss/accuracy curves, and interactive classification interfaces.
   
-How these projects prepare you for real-world ML tasks<br>
+How these projects prepare you for real-world ML tasks?<br>
 These projects mirror real-world industry scenarios where data is rarely clean and models must be rigorously evaluated. Building pipelines using industry-standard libraries like `scikit-learn`, `TensorFlow/Keras`, `Pandas`, and `Hugging Face` prepares me to design scalable, production-ready systems that solve tangible business tasks like fraud detection, customer segmentation, and automated content moderation.
 
 AI Statement (Write a paragraph on how you used Generative AI for these projects)<br>
